@@ -28,6 +28,10 @@ python3 -m jupyter lab workshop/
 
 Kernel: **PINN**. Ячейки сверху вниз, эксперимент — в конце.
 
+### Google Colab
+
+Откройте `.ipynb` в Colab → выполните ячейку **Google Colab** (clone + `pip`) → **Runtime → Restart session** → Run all. Локально эту ячейку пропускайте.
+
 | Ноутбук | Фокус эксперимента |
 |---------|-------------------|
 | `01_free_fall` | σ, N |
