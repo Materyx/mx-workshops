@@ -1,38 +1,36 @@
 # mx-workshops
 
-Материалы открытых семинаров [Materyx](https://materyx.ru): код, данные и визуализации.
+Материалы открытых семинаров [Materyx](https://materyx.ru).
 
-## Семинары
+## PINN — Красноярск 2026
 
-| | |
-|---|---|
-| **2026 / Красноярск** | Physics-Informed Neural Networks (PINN) |
+Практика по Physics-Informed Neural Networks (PyTorch).
 
-### PINN (Красноярск, 2026)
+- [Воркшоп](2026/01_Krasnoyarsk/PINN/workshop/) — 6 ноутбуков, ползунки → «Переобучить», цель **RMSE < 0.05** за 10 попыток
+- [Примеры](2026/01_Krasnoyarsk/PINN/examples/) — скрипты для показа
+- [Подробнее](2026/01_Krasnoyarsk/PINN/README.md)
 
-Практика по физико-информированным нейросетям на PyTorch:
+### Google Colab
 
-- траектория мяча (`pinn_ball_trajectory.py`)
-- маятник с данными с видео (`pinn_pendulum.py`)
-- 2D теплоперенос (`pinn_heat_transfer_2d.py`)
+Откройте ноутбук → ячейка **Google Colab** → **Runtime → Restart session** → Run all.
 
-Также есть скрипты трекинга объектов с видео (`Videos/Scripts/`) и готовые траектории в CSV.
+| Задача | Colab |
+|--------|--------|
+| Свободное падение | [Открыть](https://colab.research.google.com/github/Materyx/mx-workshops/blob/main/2026/01_Krasnoyarsk/PINN/workshop/01_free_fall.ipynb) |
+| Гармонический осциллятор | [Открыть](https://colab.research.google.com/github/Materyx/mx-workshops/blob/main/2026/01_Krasnoyarsk/PINN/workshop/02_harmonic_oscillator.ipynb) |
+| Кинетика 1-го порядка | [Открыть](https://colab.research.google.com/github/Materyx/mx-workshops/blob/main/2026/01_Krasnoyarsk/PINN/workshop/03_first_order_kinetics.ipynb) |
+| Обратимая реакция | [Открыть](https://colab.research.google.com/github/Materyx/mx-workshops/blob/main/2026/01_Krasnoyarsk/PINN/workshop/04_reversible_reaction.ipynb) |
+| Диффузия–реакция 2D | [Открыть](https://colab.research.google.com/github/Materyx/mx-workshops/blob/main/2026/01_Krasnoyarsk/PINN/workshop/05_diffusion_reaction_2d.ipynb) |
+| Диффузия с источником 2D | [Открыть](https://colab.research.google.com/github/Materyx/mx-workshops/blob/main/2026/01_Krasnoyarsk/PINN/workshop/06_diffusion_source_2d.ipynb) |
 
-```
-2026/01_Krasnoyarsk/PINN/
-├── Source/     # PINN-модели и utils
-├── Videos/     # исходники, трекинг, CSV-траектории
-└── Figs/       # результаты обучения
-```
-
-**Запуск:**
+### Локально
 
 ```bash
-cd 2026/01_Krasnoyarsk/PINN/Source
+cd 2026/01_Krasnoyarsk/PINN
 pip install -r requirements.txt
-python pinn_ball_trajectory.py
+python -m jupyter lab workshop/
 ```
 
 ## Лицензия
 
-MIT © Materyx
+[MIT](LICENSE) © Materyx
