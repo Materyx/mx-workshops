@@ -1,0 +1,19 @@
+# GitHub is a fast-forward mirror of this repository. Actions there stay off.
+stages: [mirror]
+variables:
+  GITHUB_MIRROR_REPO: Materyx/mx-workshops
+mirror-github:
+  stage: mirror
+  image: node:22-bookworm
+  interruptible: false
+  variables:
+    GIT_DEPTH: "0"
+  rules:
+    - if: $CI_COMMIT_BRANCH
+  environment:
+    name: github
+    url: https://github.com/Materyx/mx-workshops
+  before_script:
+    - apt-get update && apt-get install -y --no-install-recommends openssh-client ca-certificates
+  script:
+    - bash ci/mirror.sh
