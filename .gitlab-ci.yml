@@ -4,6 +4,8 @@ variables:
   GITHUB_MIRROR_REPO: Materyx/mx-workshops
 mirror-github:
   stage: mirror
+  # a push to GitHub needs no Docker: the runner tagged plain, which has none
+  tags: [plain]
   image: node:22-bookworm
   interruptible: false
   variables:
